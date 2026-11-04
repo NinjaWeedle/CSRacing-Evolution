@@ -50,7 +50,7 @@ List CSE: (Primary Save File)
 30: Oxiti Increceba GT (2024) owned?
 31: Evo X (2012) owned?
 32: Python STR (2015) owned?
-33:
+33: Cornado '95 owned?
 
 13 cars + 30 + 13 + 6 = 49 things to complete
 
@@ -183,6 +183,6 @@ CAR LIST (by car identifier number):
 15: Oxiti Increceba GT (2024)
 16: Evo X (2012)
 17: Python STR (2015)
-18:
+18: Cornado VR (1995)
 19*: None
 *Not purchasable at dealer
