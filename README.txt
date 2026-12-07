@@ -1,4 +1,4 @@
-CALCULATOR STREET RACING II: EVOLUTION X (Alpha) -  Expand your horizons.
+CALCULATOR STREET RACING II: EVOLUTION X (Beta) -  Expand your horizons.
 
 A drag racing game written by Oxiti8 in pure TI-BASIC for the TI-84 Evo and TI-84 Plus CE.
 
@@ -103,7 +103,7 @@ You have several options to choose from:
 
  - Buy Cars: Go here to purchase cars. Cars are divided up by continent of origin, with each continent having 4 cars for sale.
 
- - Quit: Exits CSRacing II and saves your game to Archive.
+ - Quit: Exits CSRacing II X and saves your game to Archive.
 
 
 4. GAME MODES
@@ -148,7 +148,7 @@ Each mode has its own rules:
  - Upgrades scale in cost based on the tier of the car you're upgrading- Tier 1 cars are the cheapest cars to upgrade, and Tier 3 cars are the most expensive to upgrade due to their exotic nature.
  - Upgrades offer a noticeable performance boost, but buying faster cars is eventually necessary to stay competitive.
  - Regulation races are a great way to earn Cr. - Just make sure to keep the difficulty at a level your car can handle.
- - There are at least four cars available in each tier.
+ - There are at least five cars available in each tier.
 
 
 6. CAR LIST (by car identifier number):
@@ -167,10 +167,10 @@ Each mode has its own rules:
 12: Enso (2003) - T3 - RWD - EUR
 13*: Oxiti Increceba (2023) - T3 - AWD - USA
 14*: Custom Cars
-15:
-16:
-17:
-18:
+15: Oxiti Increceba GT (2024) - T3 - AWD - USA
+16: Evo X (2012) - T2 - AWD - JPN
+17: Python STR (2015) - T3 - RWD - USA
+18: Cornado VR (1995) - T1 - FWD - EUR
 
 *Cars with "*" next to their number cannot be purchased at the Car Dealer.
 
