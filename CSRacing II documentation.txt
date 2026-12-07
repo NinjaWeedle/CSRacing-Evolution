@@ -50,7 +50,7 @@ List CSE: (Primary Save File)
 30: Oxiti Increceba GT (2024) owned?
 31: Evo X (2012) owned?
 32: Python STR (2015) owned?
-33: Cornado '95 owned?
+33: Cornado (1995) owned?
 
 13 cars + 30 + 13 + 6 = 49 things to complete
 
