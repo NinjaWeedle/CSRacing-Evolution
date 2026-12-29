@@ -158,8 +158,8 @@ Then
 		Text(Ans,230,F
 		Text(Ans,254,|LCAE(5+F
 	End
-	Text(145,195,"FINAL:
-	Text(145,254,|LCAE(21
+	Text(160,195,"FINAL:
+	Text(160,254,|LCAE(21
 	DelVar F
 	Repeat K=21 or K=105
 		If K
@@ -213,7 +213,7 @@ Then
 		"STRIP OUT INTERIOR TRIM
 		If U>=3 and F=2
 		Ans+"DRAG SLICKS
-		Text(90,20,Ans+".
+		Text(90,45,Ans+".
 		2500U|LCAE(17->C
 		Text(60,140,C
 		Text(60,95,"COST:
@@ -429,7 +429,7 @@ If C=5:Then
 			Text(75,95,"DMCA-12 \'82
 			Text(100,95,"FORKUS RS \'09
 			Text(125,95,"\'VETTE \'20
-			Text(150,95,"OXITI INCRECEBA GT \'24
+			Text(150,95,"PYTHON STR \'15
 		End
 		If F=1
 		Then
@@ -438,7 +438,7 @@ If C=5:Then
 			Text(75,95,"7-11 GT3 RS \'16
 			Text(100,95,"SACKS-O \'97
 			Text(125,95,"ENSO \'03
-			Text(150,95,"
+			Text(150,95,"CORNADO \'95
 		End
 		If F=2
 		Then
@@ -468,7 +468,7 @@ If C=5:Then
 						4|E4->C
 						2->N
 						1->I
-						19->B
+						YELLOW->B
 					End
 					If D=1
 					Then
@@ -476,7 +476,7 @@ If C=5:Then
 						2|E4->C
 						7->N
 						1->I
-						22->B
+						MEDGRAY->B
 					End
 					If D=2
 					Then
@@ -484,7 +484,7 @@ If C=5:Then
 						35|E3->C
 						3->N
 						2->I
-						14->B
+						GREEN->B
 					End
 					If D=3
 					Then
@@ -492,15 +492,15 @@ If C=5:Then
 						9|E4->C
 						6->N
 						3->I
-						18->B
+						LTBLUE->B
 					End
 					If D=4
 					Then
-						"OXITI INCRECEBA GT \'24->Str3
-						6|E5->C
-						15->N
+						"PYTHON STR \'15->Str3
+						1|E5->C
+						17->N
 						3->I
-						10->B
+						RED->B
 					End
 				End
 				If F=1
@@ -511,7 +511,7 @@ If C=5:Then
 						11|E4->C
 						4->N
 						2->I
-						15->B
+						ORANGE->B
 					End
 					If D=1
 					Then
@@ -519,7 +519,7 @@ If C=5:Then
 						15|E4->C
 						5->N
 						3->I
-						15->B
+						ORANGE->B
 					End
 					If D=2
 					Then
@@ -527,7 +527,7 @@ If C=5:Then
 						19|E3->C
 						8->N
 						2->I
-						12->B
+						BLACK->B
 					End
 					If D=3
 					Then
@@ -535,10 +535,15 @@ If C=5:Then
 						1|E6->C
 						12->N
 						3->I
-						11->B
+						RED->B
 					End
 					If D=4
 					Then
+						"CORNADO VR \'95->Str3
+						2|E4->C
+						18->N
+						1->I
+						RED->B
 					End
 				End
 				If F=2
@@ -549,7 +554,7 @@ If C=5:Then
 						18|E3->C
 						1->N
 						1->I
-						14->B
+						GREEN->B
 					End
 					If D=1
 					Then
@@ -557,7 +562,7 @@ If C=5:Then
 						4|E4->C
 						9->N
 						2->I
-						20->B
+						WHITE->B
 					End
 					If D=2
 					Then
@@ -565,7 +570,7 @@ If C=5:Then
 						5|E4->C
 						10->N
 						2->I
-						N->B
+						BLUE->B
 					End
 					If D=3
 					Then
@@ -573,7 +578,7 @@ If C=5:Then
 						115|E3->C
 						11->N
 						3->I
-						17->B
+						NAVY->B
 					End
 					If D=4
 					Then
@@ -581,7 +586,7 @@ If C=5:Then
 						25|E3->C
 						16->N
 						2->I
-						24->B
+						DARKGRAY->B
 					End
 				End
 				ClrDraw
@@ -693,9 +698,9 @@ If C=3:Then
 	If |LCSE(18
 	Text(190,Ans,"INCRECEBA
 	If |LCSE(31
-	Text(150,Ans,"EVO X \'12
+	Text(Ans,Ans,"EVO X
 	If |LCSE(33
-	Text(170,Ans,"SANDROE
+	Text(170,Ans,"CORNADO
 	Repeat K=21 or K=105
 		If K
 		Text(~1,20A+29,5+130F," 
@@ -714,8 +719,8 @@ If C=3:Then
 		End
 		If A=7 and |LCSE(32
 		Then
-			"PYTHON STR \'15->Str9
-			{17,7,6,206,6,2.26,1.58,1.19,1,.77,.63,0,3.1,.2,.11,11,3,645,600,26.9,3.55,1,16,1522,1,2->CAE
+			"CORNADO VR \'95->Str9
+			{18,7,4,145,5,3.3,1.944,1.308,1.034,.838,0,0,1.6,.2,.19,11,1,187,180,23.07,3.647,2,10,1240,2,1->CAE
 		End
 		If A=6 and |LCSE(31
 		Then
@@ -755,7 +760,8 @@ If C=3:Then
 	Else
 		If A=7 and |LCSE(33
 		Then
-			
+			"PYTHON STR \'15->Str9
+			{17,7,6,206,6,2.26,1.58,1.19,1,.77,.63,0,3.2,.2,.11,11,3,645,600,26.9,3.55,1,16,1522,1,2->CAE
 		End
 		If A=6 and |LCSE(30
 		Then
@@ -835,14 +841,14 @@ ClrHome
 "CPU->Str2
 1->L
 "CAR SPECIFIC->Str4
-If 14=|LCSE(3
+If 19<=|LCSE(3
 "CUSTOM SPEC->Str4
 DelVar D
 DelVar J
 DelVar W
 DelVar theta
 ClrDraw
-Menu("        EVENT LIST"+Str0,"REGULATION",A,"LADDER",B,"TIME TRIALS",C,Str4,D,"SPECIAL EVENTS",E,"MACHINE TEST",F,"BACK TO HOME",0
+Menu("EVENT LIST"+Str0,"REGULATION",A,"LADDER",B,"TIME TRIALS",C,Str4,D,"SPECIAL EVENTS",E,"MACHINE TEST",F,"BACK TO HOME",0
 Lbl F
 8->L
 Goto 1
@@ -851,7 +857,8 @@ Lbl E
 BackgroundOn 23
 DelVar C
 Horizontal 3.2,16
-For(X,0,|LCSE(4
+|LCSE(4->N
+For(X,0,N
 	TextColor(12
 	If |LCSE(21+X
 	TextColor(20
@@ -868,26 +875,28 @@ For(X,0,|LCSE(4
 	If X=5
 	Text(130,17,"small6. TIER 3 CHAMPIONSHIP
 	If X=6
-	Text(150,17,"small7. RAINY DAY CHECK
+	Text(150,17,"small7. RAIN CHECK
 	If X=7
-	Text(170,17,"small8. TIDAL WAVE
+	Text(170,17,"small8. INCRECEBA VS. INCRECEBA
 End
 TextColor(20
 Text(~1,2,165,"SPECIAL EVENTS
-X-(X=8->X
-Text(50+20X,17,"BACK
 X-1->X
+Text(50+20(X-(X=8)),17,"BACK
 Repeat K=21 or K=105
 	If K
 	Text(~1,20C+30,5," 
-	C-(C and K=25)+(K=34 and C<=|LCSE(4->C
+	C-(C and K=25)+(K=34 and C<=N->C
+	BackgroundOff
+	If C>N
+	0->C
 	Text(~1,20C+31,5,"[|>]
 	getKey->K
 End
 |LCAE(22->B
 |LCAE(17->A
 11->Q
-If C>X
+If C>=N
 Goto 2
 If not(C
 Then
@@ -959,6 +968,11 @@ Then
 		9->C
 	End
 End
+If C=7
+
+If C=8
+
+
 If C=9
 Goto 2
 0->|LCSE(21+C
@@ -966,23 +980,24 @@ Goto 2
 Goto 1
 Lbl D
 5->W
-|LCSE(3->A
+|LCSE(3
+Ans+(Ans=14->A
 Text(~1,2,165,"CAR SPECIFIC
 TextColor(15
 Horizontal 3.2,15
-If A>=14
+If A>=19
 Then
 	Horiz
-	Text(~1,35,60,"CUSTOM SPEC
+	Text(~1,55,99,"CUSTOM SPEC
 	Input "LAUNCH MPH?",D
 	Input "ACCEL. LVL?",J
 	Input "LENGTH?",L
 Else
 	SetUpEditor L1
-	{0,9,1,12,9,1,2,3,3,0,0,3,9,1,.9,1.6,1.4,2.1,2.2,.9,1.25,1.7,1.9,2.3,2.2,2->L1
+	{0,9,1,12,9,1,2,3,3,0,0,3,9,0,3,17,6,~2,1,.9,1.6,1.4,2.1,2.2,.9,1.25,1.7,1.9,2.3,2.2,2,0,2.5,1,2,.85->L1
 	L1(A->D
-	L1(13+A->J
-	1+(A=13->L
+	L1(18+A->J
+	1+(A=18->L
 	W(A=|LCAE(1->W
 	Text(~1,80,125,"CAR
 	Text(~1,80,165,A
@@ -991,9 +1006,12 @@ Else
 	TextColor(11
 	If not(W
 	Text(110,120,"REQUIRE\D
-	If 111!=int(|LCSE(5+|LCAE(1
-	DelVar W
-	Text(150,90,"CAR MUST BE STOCK
+	|LCAE(1
+	If 111!=int(|LCSE(5+Ans+10(14<Ans
+	Then
+		DelVar W
+		Text(150,90,"CAR MUST BE STOCK
+	End
 	Pause 
 End
 .1D->D
@@ -1009,15 +1027,15 @@ Goto 2
 Text(~1,2,190,"TIME TRIALS
 Horizontal 3.2,11
 Horizontal 2.3,11
-Text(28,99,"TIER
+Text(28,135,"TIER
 |LCAE(17
 DelVar A
-Text(28,134,Ans
+Text(28,170,Ans
 Text(80,150,|LTTR(3+Ans
-Text(80,150,|LTTR(Ans
+Text(110,150,|LTTR(Ans
 Text(80,30,"LONG TRACK
-Text(120,30,"SHORT TRACK
-Text(150,30,"BACK
+Text(110,30,"SHORT TRACK
+Text(140,30,"BACK
 Repeat K=21 or K=105
 	If K
 	Text(~1,30A+81,14," 
@@ -1077,8 +1095,8 @@ DelVar O
 1->DeltaX
 4.1->Ymax
 ~Ans->Ymin
-Text(0,95,"VS.
-Text(0,119,Str2
+Text(0,99,"VS.
+Text(0,124,Str2
 1->G
 19+(W>=4 or W=2
 TextColor(Ans
@@ -1290,7 +1308,7 @@ Else
 	TextColor(14
 	Text(~1,40,119,"YOU WIN
 	TextColor(12
-	If 14>|LCSE(3
+	If 19>|LCSE(3
 	(W=5)+|LCSE(3->|LCSE(3
 	If W=3
 	Then
