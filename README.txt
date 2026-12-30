@@ -103,7 +103,7 @@ You have several options to choose from:
 
  - Buy Cars: Go here to purchase cars. Cars are divided up by continent of origin, with each continent having 4 cars for sale.
 
- - Quit: Exits CSRacing II X and saves your game to Archive.
+ - Quit: Exits CSRacing II Evo X and saves your game to Archive.
 
 
 4. GAME MODES
@@ -126,10 +126,11 @@ Each mode has its own rules:
 - *Custom Spec: This one does not appear on the event list initially. To access it, you must beat all 13 of the Car Specific races. Once you've beaten them all, the "Car Specific" option on the event list will be replaced with "Custom Spec".
   -- Custom Spec allows you to mess with the race settings to your heart's content, even if it might cause an error. You can set the racetrack length as high or low as you want, mess with the more advanced opponent AI type (including making them go backwards if you really want although this will cause an error), and earn big prize money.
 
-- Special Events: Race in 6 unique events with various restrictions and differences depending on the event. Beat each event in order to unlock the next one.
+- Special Events: Race in 8 unique events with various restrictions and differences depending on the event. Beat each event in order to unlock the next one.
   -- Every even-numbered Special Event is a championship, meaning it consists of three back-to-back races as opposed to one.
   -- Beating the fifth Special Event unlocks the Oxiti Increceba- an incredibly fast car!
-  -- Beating the sixth and final Special Event gets you a Custom Car license, allowing you to use Custom Cars you've created in CSRacing II.
+  -- Beating the sixth Special Event gets you a Custom Car license, allowing you to use Custom Cars you've created in CSRacing II  (Though that isn't relevant for Evo X yet.)
+  -- Beating the seventh Special Event unlocks the 2024 Oxiti Increceba GT, formerly a DLC car.
 
 - Machine Test: Test out your car's top speed here. There's no CR. prize here.
   -- Your top speed is recorded in this mode- try to shoot for a high score!
@@ -192,8 +193,8 @@ Event 3: JP Tuner Trials - Allows only JP cars
 Event 4: Tier 2 Championship - Allows all Tier 2 cars
 Event 5: Top speed Showdown - All cars allowed
 Event 6: Tier 3 Championship - Allows all Tier 3 cars
-Event 7:
-Event 8:
+Event 7: Increceba vs. Increceba - Allows only increcebas
+Event 8: Rain Check - Traction is halved, allows all cars
 
 
 < III. EXTRA INFORMATION >

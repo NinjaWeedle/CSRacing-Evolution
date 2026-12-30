@@ -847,6 +847,7 @@ DelVar D
 DelVar J
 DelVar W
 DelVar theta
+DelVar I
 ClrDraw
 Menu("EVENT LIST"+Str0,"REGULATION",A,"LADDER",B,"TIME TRIALS",C,Str4,D,"SPECIAL EVENTS",E,"MACHINE TEST",F,"BACK TO HOME",0
 Lbl F
@@ -875,9 +876,9 @@ For(X,0,N
 	If X=5
 	Text(130,17,"small6. TIER 3 CHAMPIONSHIP
 	If X=6
-	Text(150,17,"small7. RAIN CHECK
+	Text(150,17,"small7. INCRECEBA VS. INCRECEBA
 	If X=7
-	Text(170,17,"small8. INCRECEBA VS. INCRECEBA
+	Text(170,17,"small8. RAIN CHECK
 End
 TextColor(20
 Text(~1,2,165,"SPECIAL EVENTS
@@ -916,7 +917,7 @@ Then
 	If A=1
 	Then
 		1.4->J
-		19->Q
+		YELLOW->Q
 		"TJ->Str2
 	Else
 		Pause "TIER 1 CARS ONLY
@@ -930,7 +931,7 @@ Then
 		"MAYEO->Str2
 		.3->D
 		2->J
-		10->Q
+		BLUE->Q
 	Else
 		Pause "TIER 2 JP CARS ONLY
 		9->C
@@ -942,7 +943,7 @@ Then
 	Then
 		2.1->J
 		"B.D->Str2
-		13->Q
+		MAGENTA->Q
 	Else
 		Pause "TIER 2 CARS ONLY
 		9->C
@@ -953,7 +954,7 @@ Then
 	4->L
 	.5->D
 	2.3->J
-	14->Q
+	GREEN->Q
 	"GAMMA->Str2
 End
 If C=5
@@ -961,7 +962,7 @@ Then
 	If A=3
 	Then
 		2.9->J
-		17->Q
+		NAVY->Q
 		"BANCHOR->Str2
 	Else
 		Pause "TIER 3 CARS ONLY
@@ -969,10 +970,23 @@ Then
 	End
 End
 If C=7
-
+Then
+	|LCAE(1
+	If Ans=13 or Ans=115
+	Then
+		5->L
+		2.6->J
+		"OXITI->Str2
+	Else
+		Pause "INCRECEBAS ONLY
+		9->C
+	End
+End
 If C=8
+Then
+	1->I
 
-
+End
 If C=9
 Goto 2
 0->|LCSE(21+C
@@ -992,6 +1006,7 @@ Then
 	Input "LAUNCH MPH?",D
 	Input "ACCEL. LVL?",J
 	Input "LENGTH?",L
+	Input "WEATHER?",I
 Else
 	SetUpEditor L1
 	{0,9,1,12,9,1,2,3,3,0,0,3,9,0,3,17,6,~2,1,.9,1.6,1.4,2.1,2.2,.9,1.25,1.7,1.9,2.3,2.2,2,0,2.5,1,2,.85->L1
@@ -1233,6 +1248,7 @@ TextColor(12
 Text(150,160,"GEAR
 Text(150,115,"MPH
 Text(~1,175,170,G
+V(1+I->V
 Repeat P>=240L
 	getKey->K
 	If K=25 and G<C
@@ -1344,7 +1360,7 @@ If theta
 Then
 	If not(fPart(theta
 	Then
-		If Z<|LTTR(theta
+		If Z[<|]LTTR(theta
 		Then
 			Disp "NEW RECORD!
 			Z->|LTTR(theta
@@ -1371,6 +1387,11 @@ Then
 				111.11->|LCSE(18
 				Disp "OXITI INCRECEBA UNLOCKED
 			End
+			If A=8 and not(|LCSE(30
+			Then
+				111.12->|LCSE(30
+				Disp "OXITI INCRECEBA GT UNLOCKED
+			End
 		Else
 			If 3<=B
 			Then
@@ -1394,21 +1415,21 @@ Then
 					Then
 						.3->D
 						1.5->J
-						16->Q
+						BROWN->Q
 						"MILLER->Str2
 					End
 					If A=4
 					Then
 						.2->D
 						2.2->J
-						12->Q
+						BLACK->Q
 						"ROCKY->Str2
 					End
 					If A=6
 					Then
 						.3->D
 						2.8->J
-						24->Q
+						DARKGRAY->Q
 						"GIO->Str2
 					End
 				Else
@@ -1416,14 +1437,14 @@ Then
 					Then
 						.5->D
 						1.52->J
-						11->Q
+						RED->Q
 						"WINNACE->Str2
 					End
 					If A=4
 					Then
 						.3->D
 						2.3->J
-						10->Q
+						BLUE->Q
 						"KENIDO->Str2
 					End
 					If A=6
@@ -1431,16 +1452,22 @@ Then
 						.2->D
 						3->J
 						"MUNCHER->Str2
-						18->Q
+						LTBLUE->Q
 					End
+					If A=8
+					Then
+						"OXITI->Str2
+						
+						
+						RED->Q
+					End
+					Output(7,8,"VS.
+					Output(7,12,Str2
 				End
-				Output(7,8,"VS.
-				Output(7,12,Str2
 			End
+			Pause 
 		End
-		Pause 
 	End
-End
-If theta
-Goto 1
-Goto 0
+	If theta
+	Goto 1
+	Goto 0
