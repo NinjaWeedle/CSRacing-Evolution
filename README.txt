@@ -2,9 +2,9 @@ CALCULATOR STREET RACING II: EVOLUTION X V1.0 -  Expand your horizons.
 
 A drag racing game written by Oxiti8 in pure TI-BASIC for the TI-84 Evo and TI-84 Plus CE.
 
-The ultimate drag racing game just got more intense. Powered by the one of the most advanced racing engines ever seen in a pure TI-BASIC game, CSRacing II allows you buy, paint, tune, and race 17 different cars
+The ultimate drag racing game has evolved. Powered by the one of the most advanced racing engines ever seen in a pure TI-BASIC game, CSRacing II Evo X allows you buy, paint, tune, and race 17 different cars
 on 2 detailed tracks in 7 different event types. Compete with your friends for the best times in Time Trials, Conquer the 8 championships of Special Events, or just test your car's
-top speed in Machine Test. You can also race in returning events like Regulation, Ladder, Custom Spec and the challenging Car Specific races. How you race is for you to decide.
+top speed in Machine Test. Evo X adds 4 new cars, 2 new special events, and weather conditions to the mix. How you race is for you to decide.
 
 NOTE: This version of the game is designed for the TI-84 Evo only.  If you are looking for the TI-84 Plus CE version, you can find it here: https://github.com/NinjaWeedle/CSRacing-Evolution/tree/master
 _________________________________________________________
@@ -37,7 +37,7 @@ Send CSRIIEX.8xp2 to RAM on your calculator using TI-Connect Evo.
 
 2. HOW TO PLAY:
 
-When you first start CSRacing II: Evolution S, you wont be given a car, but rather 20000 Credits to use to purchase a car.
+When you first start CSRacing II: Evolution X, you wont be given a car, but rather 20000 Credits to use to purchase a car.
 To buy your first car, navigate to the "BUY CARS" option in the home menu and press 2nd or Enter to select it.
 
 CR:20000____________HOME_
@@ -131,7 +131,7 @@ Each mode has its own rules:
   -- Beating the fifth Special Event unlocks the Oxiti Increceba- an incredibly fast car!
   -- Beating the sixth Special Event gets you a Custom Car license, allowing you to use Custom Cars you've created in CSRacing II  (Though that isn't relevant for Evo X yet.)
   -- Beating the seventh Special Event unlocks the 2024 Oxiti Increceba GT, formerly a DLC car.
-  -- Beating the eighth Special Event unlocks configurable weather conditions in regulation races, which affects traction and the optimal launch RPM. (0 = Default, 1 = Rain, 2 = Snow, 3 = Ice)
+  -- Beating the eighth Special Event unlocks configurable weather conditions in regulation races, which affects traction and the optimal launch RPM for your car. (0 = Default, 1 = Rain, 2 = Snow, 3 = Ice)
 
 - Machine Test: Test out your car's top speed here. There's no CR. prize here.
   -- Your top speed is recorded in this mode- try to shoot for a high score!
@@ -169,7 +169,7 @@ Each mode has its own rules:
 12: Enso (2003) - T3 - RWD - EUR
 13*: Oxiti Increceba (2023) - T3 - AWD - USA
 14*: Custom Cars
-15: Oxiti Increceba GT (2024) - T3 - AWD - USA
+15*: Oxiti Increceba GT (2024) - T3 - AWD - USA
 16: Evo X (2012) - T2 - AWD - JPN
 17: Python STR (2015) - T3 - RWD - USA
 18: Cornado VR (1995) - T1 - FWD - EUR

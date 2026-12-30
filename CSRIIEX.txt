@@ -1,49 +1,49 @@
 :"CALCULATOR STREET RACING II EVO X
 Full
-BackgroundOn 12
+BackgroundOn BLACK
 DetectOff
 AxesOff
 ZInteger
 .5->DeltaX
-~21->Xmin
+~LTGRAY->Xmin
 111->Xmax
 ~7->Ymin
 75->Ymax
 DelVar H
 "                                 ->Str0
-14
+GREEN
 TextColor(Ans
-Line(1,15,1,10,11
+Line(1,ORANGE,1,BLUE,RED
 Text(5,55,"CALCULATOR STREET RACING II:
-Line(1,10,9,5,Ans
-Line(1,15,25,19,Ans
-Line(25,13,25,19,Ans
-Line(25,19,37,19,Ans
-Line(15,14.5,25,13,Ans
-Line(15,14.5,1,Ans,Ans
-Line(37,19,52,13,Ans
-Line(52,13,58,12,Ans
-Line(58,12,70,7,Ans
+Line(1,BLUE,9,5,Ans
+Line(1,ORANGE,25,YELLOW,Ans
+Line(25,MAGENTA,25,YELLOW,Ans
+Line(25,YELLOW,37,YELLOW,Ans
+Line(ORANGE,14.5,25,MAGENTA,Ans
+Line(ORANGE,14.5,1,Ans,Ans
+Line(37,YELLOW,52,MAGENTA,Ans
+Line(52,MAGENTA,58,BLACK,Ans
+Line(58,BLACK,70,7,Ans
 Line(70,7,68,4,Ans
 Line(68,4,61,4,Ans
-Line(61,11,65,Ans,Ans
-Line(65,Ans,65,10,19
-Line(50,4,21,4,Ans
+Line(61,RED,65,Ans,Ans
+Line(65,Ans,65,BLUE,19
+Line(50,4,LTGRAY,4,Ans
 SetUpEditor CAE,CSE,TTR
 For(X,59,63
-	Line(X+7,52,X,62,11
-	Line(X,52,X+7,62,11
+	Line(X+7,52,X,62,RED
+	Line(X,52,X+7,62,RED
 End
-12
-Line(51,13,25,13,Ans
-Line(45,6.5,22,6.5,Ans
-Line(52,13,45,6,Ans
-Line(29,6.5,25,13,Ans
+BLACK
+Line(51,MAGENTA,25,MAGENTA,Ans
+Line(45,6.5,MEDGRAY,6.5,Ans
+Line(52,MAGENTA,45,6,Ans
+Line(29,6.5,25,MAGENTA,Ans
 Circle(55,5,4,Ans
-Circle(15,5,4,Ans
+Circle(ORANGE,5,4,Ans
 TextColor(Ans
 Text(~1,40,97,"EVOLUTION
-BackgroundOn 20
+BackgroundOn WHITE
 Text(190,195,"OXITI8 2022-2026
 Text(90,60,"PRES\S ENTER TO START GAME
 Pause 
@@ -52,7 +52,7 @@ If not(|LCSE(29
 Then
 	randInt(1,8^5->|LCSE(29
 	2|E4->|LCSE(1
-	19->|LCSE(2
+	YELLOW->|LCSE(2
 End
 6->dim(|LTTR
 If not(|LTTR(1
@@ -64,8 +64,8 @@ BackgroundOff
 26->dim(|LCAE
 If not(|LCAE(1
 Then
-	12->|LCAE(16
-	19->|LCAE(1
+	BLACK->|LCAE(BROWN
+	YELLOW->|LCAE(1
 	"NONE->Str9
 End
 Full
@@ -76,30 +76,30 @@ ZDecimal
 ~Ans->Ymin
 6.6->Xmax
 ~Ans->Xmin
-Line(Ans,1.1,Ans,~Ans,22
-TextColor(12
+Line(Ans,1.1,Ans,~Ans,MEDGRAY
+TextColor(BLACK
 Text(~1,2,265,"HOME
-Horizontal 3.2,24
+Horizontal 3.2,DARKGRAY
 ~2
-Line(Ans,2.3,7,2.3,24
-Line(Ans,~1,7,~1,24
-Vertical Ans,22
-|LCAE(17
-TextColor(Ans+13
+Line(Ans,2.3,7,2.3,DARKGRAY
+Line(Ans,~1,7,~1,DARKGRAY
+Vertical Ans,MEDGRAY
+|LCAE(NAVY
+TextColor(Ans+MAGENTA
 Text(160,260,"TIER
 Text(~1,176,270,Ans
-TextColor(|LCAE(16
+TextColor(|LCAE(BROWN
 120
 Text(28,Ans,Str9
-TextColor(12
+TextColor(BLACK
 Text(145,Ans,"HP:
-Text(145,200,|LCAE(18
+Text(145,200,|LCAE(LTBLUE
 Text(160,Ans,"LB-FT:
-Text(160,200,|LCAE(19
+Text(160,200,|LCAE(YELLOW
 Text(175,Ans,"WT(KG):
-Text(175,200,|LCAE(24
+Text(175,200,|LCAE(DARKGRAY
 Text(190,Ans,"REGION:
-|LCAE(22->X
+|LCAE(MEDGRAY->X
 If X=1
 "USA
 If X=2
@@ -111,7 +111,7 @@ Text(123,170,"CAR INFO
 DelVar C
 Text(0,0,"CR:
 Text(0,20,|LCSE(1
-18
+LTBLUE
 Text(155,Ans,"BUY CARS
 Text(30,Ans,"GO RACE
 Text(55,Ans,"TUNING
@@ -120,7 +120,7 @@ Text(105,Ans,"CHANGE CAR
 Text(130,Ans,"RECORDS
 Text(180,Ans,"QUIT
 {0->L4
-|LCAE(16
+|LCAE(BROWN
 DelVar C
 Repeat K=21 or K=105
 	If K
@@ -133,7 +133,7 @@ DelVar A
 If C=1 and 19!=|LCAE(1
 Then
 	ClrDraw
-	Horizontal 3.2,19
+	Horizontal 3.2,YELLOW
 	|LCAE(1
 	|LCSE(5+Ans+10(14<Ans->A
 	Text(~1,2,230,"TUNING
@@ -143,7 +143,7 @@ Then
 	10fPart(.1int(A->L
 	10fPart(.1int(.1A->M
 	int(.01A->N
-	18
+	LTBLUE
 	Text(35,Ans,"ENGINE
 	Text(60,Ans,"WEIGHT
 	Text(85,Ans,"TIRES
@@ -153,7 +153,7 @@ Then
 	Text(60,6Ans,M
 	Text(85,6Ans,N
 	For(F,1,|LCAE(5
-		15+18F
+		ORANGE+LTBLUEF
 		Text(Ans,195,"GEAR  :
 		Text(Ans,230,F
 		Text(Ans,254,|LCAE(5+F
@@ -161,7 +161,7 @@ Then
 	Text(160,195,"FINAL:
 	Text(160,254,|LCAE(21
 	DelVar F
-	Repeat K=21 or K=105
+	Repeat K=LTGRAY or K=105
 		If K
 		Text(~1,25F+34,3," 
 		F-(F and K=25)+(K=34 and F<4->F
@@ -214,7 +214,7 @@ Then
 		If U>=3 and F=2
 		Ans+"DRAG SLICKS
 		Text(90,45,Ans+".
-		2500U|LCAE(17->C
+		2500U|LCAE(NAVY->C
 		Text(60,140,C
 		Text(60,95,"COST:
 		Text(190,10,"BACK
@@ -224,10 +224,10 @@ Then
 		Else
 			Text(190,125,"OWNED
 		End
-		Repeat K>=11 and K<=15
+		Repeat K>=RED and K<=ORANGE
 			getKey->K
 		End
-		If K>=12 and K<=15
+		If K>=BLACK and K<=ORANGE
 		Then
 			If U<=3 and U and C<=|LCSE(1
 			Then
@@ -243,19 +243,19 @@ Then
 				End
 				If F=1
 				Then
-					.1+|LCAE(13->|LCAE(13
-					|LCAE(24)-50->|LCAE(24
+					.1+|LCAE(MAGENTA->|LCAE(MAGENTA
+					|LCAE(DARKGRAY)-50->|LCAE(DARKGRAY
 				End
 				If F=2
-				|LCAE(23)-2->|LCAE(23
-				TextColor(14
+				|LCAE(GRAY)-2->|LCAE(GRAY
+				TextColor(GREEN
 				8->C
 				Text(~1,90,95,"OWNED
 				Pause 
 			End
 			If C>9 and U<=3
 			Then
-				Text(~1,80,20,"INSUFFICIENT FUNDS
+				Text(~1,80,WHITE,"INSUFFICIENT FUNDS
 				Pause 
 			End
 		End
@@ -281,7 +281,7 @@ Then
 			|LCSE(1)+U-111->|LCSE(1
 			~.1+fPart(.1U->A
 			|LCAE(13)-A->|LCAE(13
-			A10->A
+			ABLUE->A
 			|LCAE(4)-A2->|LCAE(4
 			|LCAE(18)-A10->|LCAE(18
 			|LCAE(19)-A10->|LCAE(19
@@ -306,7 +306,7 @@ If C=2:Then
 	Text(0,25,C
 	Text(40,95,"CURRENT COLOR:
 	Text(95,133,"COST: 25
-	|LCAE(16
+	|LCAE(BROWN
 	TextColor(Ans
 	Text(40,205,Ans
 	If 19=|LCAE(1
@@ -319,12 +319,12 @@ If C=2:Then
 		Pt-On(~.1,~.6,Ans
 		Input "INPUT COLOR:",A
 		If A>24 or A<10
-		12->A
-		If C>=25 and A!=|LCAE(16
+		BLACK->A
+		If C>=25 and A!=|LCAE(BROWN
 		Then
-			A->|LCAE(16
+			A->|LCAE(BROWN
 			.01A+int(|LCSE(5+|LCAE(1->|LCSE(5+|LCAE(1
-			TextColor(12
+			TextColor(BLACK
 			Text(40,50,Str0
 			Text(40,115,"REPAINTING...
 			C-25->|LCSE(1
@@ -353,9 +353,9 @@ If C=4:Then
 	ClrDraw
 	Text(0,0,|LCSE(29
 	Text(~1,2,240,"RECORDS
-	Horizontal 3.2,12
+	Horizontal 3.2,BLACK
 	Text(~1,30,4A,"TIME TRIALS
-	Horizontal 2.3,12
+	Horizontal 2.3,BLACK
 	Text(60,190,"LONG
 	Text(60,80,"SHORT
 	Text(80,2,"TIER 1
@@ -367,28 +367,28 @@ If C=4:Then
 	For(F,1,3
 		Text(60+AF,195,|LTTR(3+F
 	End
-	Line(~4.4,2.2,~4.4,~1.8,12
+	Line(~4.4,2.2,~4.4,~1.8,BLACK
 	Text(160,8A,"RECORD MPH:
 	Text(180,8A,|LCSE(5
-	TextColor(10
+	TextColor(BLUE
 	171
 	Text(Ans,0,"LADDER:
-	Text(Ans,55,|LCSE(2)-14
+	Text(Ans,55,|LCSE(2)-GREEN
 	Text(Ans,75,"/30
-	TextColor(15
+	TextColor(ORANGE
 	Text(155,95,iPart(|LCSE(3)-.9
 	Text(155,0,"CAR SPECIFIC:
 	Text(155,115,"/13
-	TextColor(16
+	TextColor(BROWN
 	187
 	Text(Ans,0,"SPECIAL EVENTS:
 	Text(Ans,115,|LCSE(4
 	Text(Ans,130,"/8
-	Horizontal 1.2,11
-	Horizontal .2,14
-	Horizontal ~.8,18
-	Horizontal ~1.8,12
-	Line(0,2.2,0,~7,12
+	Horizontal 1.2,RED
+	Horizontal .2,GREEN
+	Horizontal ~.8,LTBLUE
+	Horizontal ~1.8,BLACK
+	Line(0,2.2,0,~7,BLACK
 	Pause 
 End
 DelVar F
@@ -397,8 +397,8 @@ If C=5:Then
 	1->A
 	Repeat F=3 or D=3
 		ClrDraw
-		Horizontal 3.2,17
-		Horizontal 2.3,17
+		Horizontal 3.2,NAVY
+		Horizontal 2.3,NAVY
 		Text(~1,2,220,"BUY CARS
 		Text(0,0,"CR:
 		|LCSE(1->C
@@ -409,7 +409,7 @@ If C=5:Then
 		Text(80,Ans,"EUROPE
 		Text(105,Ans,"ASIA
 		Text(130,Ans,"BACK
-		Repeat K=21 or K=105
+		Repeat K=LTGRAY or K=105
 			If K
 			Text(~1,25F+54,75," 
 			F-(F and K=25)+(K=34 and F<3->F
@@ -419,8 +419,8 @@ If C=5:Then
 		For(X,28,148,15
 			Text(~1,X,0,Str0
 		End
-		Horizontal 2.3,17
-		TextColor(12
+		Horizontal 2.3,NAVY
+		TextColor(BLACK
 		Text(175,95,"BACK
 		If not(F
 		Then
@@ -451,7 +451,7 @@ If C=5:Then
 		End
 		If F!=3
 		Then
-			Repeat K=21 or K=105
+			Repeat K=LTGRAY or K=105
 				If K
 				Text(~1,25D+49,80," 
 				D-(D and K=25)+(D<5 and K=34->D
@@ -498,7 +498,7 @@ If C=5:Then
 					Then
 						"PYTHON STR \'15->Str3
 						1|E5->C
-						17->N
+						NAVY->N
 						3->I
 						RED->B
 					End
@@ -533,7 +533,7 @@ If C=5:Then
 					Then
 						"ENSO \'03->Str3
 						1|E6->C
-						12->N
+						BLACK->N
 						3->I
 						RED->B
 					End
@@ -541,7 +541,7 @@ If C=5:Then
 					Then
 						"CORNADO VR \'95->Str3
 						2|E4->C
-						18->N
+						LTBLUE->N
 						1->I
 						RED->B
 					End
@@ -568,7 +568,7 @@ If C=5:Then
 					Then
 						"GTR R33 \'97->Str3
 						5|E4->C
-						10->N
+						BLUE->N
 						2->I
 						BLUE->B
 					End
@@ -576,7 +576,7 @@ If C=5:Then
 					Then
 						"GTR R35 \'17->Str3
 						115|E3->C
-						11->N
+						RED->N
 						3->I
 						NAVY->B
 					End
@@ -584,14 +584,14 @@ If C=5:Then
 					Then
 						"EVO X \'12->Str3
 						25|E3->C
-						16->N
+						BROWN->N
 						2->I
 						DARKGRAY->B
 					End
 				End
 				ClrDraw
 				|LCSE(N+5+10(N>14->O
-				Horizontal 3.2,17
+				Horizontal 3.2,NAVY
 				Text(~12,2,220,"BUY CARS
 				Horizontal ~3.2
 				Text(0,0,"CR:
@@ -603,11 +603,11 @@ If C=5:Then
 				Text(97,155,"#
 				Pt-On(.12,0,B
 				Pt-On(~.1,0,B
-				Pxl-On(101,165,19
-				Pxl-On(106,165,19
-				Pxl-On(101,156,11
-				Pxl-On(106,156,11
-				TextColor(12
+				Pxl-On(101,165,YELLOW
+				Pxl-On(106,165,YELLOW
+				Pxl-On(101,156,RED
+				Pxl-On(106,156,RED
+				TextColor(BLACK
 				Text(30,140,"TIER
 				Text(30,175,I
 				Text(130,94,"COST:
@@ -621,7 +621,7 @@ If C=5:Then
 				Else
 					Text(190,95,"PURCHASE CAR
 				End
-				0->K
+				DelVar K
 				Line(~4.5,~5,~4.5,~3.2
 				Repeat K>=11 and K<=15
 					getKey->K
@@ -632,13 +632,13 @@ If C=5:Then
 					Then
 						|LCSE(1)-C->|LCSE(1
 						111+.01B->|LCSE(N+5+10(N>14
-						TextColor(14
+						TextColor(GREEN
 						Text(~1,90,90,"CAR PURCHASED
 					Else
-						TextColor(11
+						TextColor(RED
 						Text(~1,90,60,"INSUFFICIENT FUNDS
 					End
-					TextColor(12
+					TextColor(BLACK
 					Pause 
 				End
 			End
@@ -656,7 +656,7 @@ End
 If C=3:Then
 	DelVar F
 	ClrDraw
-	20
+	WHITE
 	Text(~1,2,210,"CHANGE CAR
 	Horizontal 3.2
 	For(Y,0,1
@@ -674,36 +674,36 @@ If C=3:Then
 	Text(70,Ans,"FORKUS RS
 	If |LCSE(9
 	Text(90,Ans,"CONTACT LP400
-	If |LCSE(10
+	If |LCSE(BLUE
 	Text(110,Ans,"7-11 GT3 RS
-	If |LCSE(11
+	If |LCSE(RED
 	Text(130,Ans,"\'VETTE
 	If |LCSE(30
 	Text(150,Ans,"INCRECEBA GT
 	If |LCSE(32
 	Text(170,Ans,"PYTHON STR
 	150
-	If |LCSE(12
+	If |LCSE(BLACK
 	Text(30,Ans,"DMCA-12
-	If |LCSE(13
+	If |LCSE(MAGENTA
 	Text(50,Ans,"SACKS-O
-	If |LCSE(14
+	If |LCSE(GREEN
 	Text(70,Ans,"SUPER-A
-	If |LCSE(15
+	If |LCSE(ORANGE
 	Text(90,Ans,"GTR R33
-	If |LCSE(16
+	If |LCSE(BROWN
 	Text(110,Ans,"GTR R35
-	If |LCSE(17
+	If |LCSE(NAVY
 	Text(130,Ans,"ENSO
-	If |LCSE(18
+	If |LCSE(LTBLUE
 	Text(190,Ans,"INCRECEBA
 	If |LCSE(31
 	Text(Ans,Ans,"EVO X
 	If |LCSE(33
 	Text(170,Ans,"CORNADO
-	Repeat K=21 or K=105
+	Repeat K=LTGRAY or K=105
 		If K
-		Text(~1,20A+29,5+130F," 
+		Text(~1,WHITEA+29,5+130F," 
 		A-(A and K=25)+(K=34 and A<8->A
 		F-(F and K=24)+(K=26 and not(F->F
 		Text(~1,20A+31,5+130F,"[|>]
@@ -717,7 +717,7 @@ If C=3:Then
 			"OXITI INCRECEBA \'23->Str9
 			{13,9,6,230,7,3.75,2.38,1.72,1.34,1.11,.95,.8,3.2,.25,.12,15,3,525,486,26.6,3.7,1,12,1389,3,3->CAE
 		End
-		If A=7 and |LCSE(32
+		If A=7 and |LCSE(33
 		Then
 			"CORNADO VR \'95->Str9
 			{18,7,4,145,5,3.3,1.944,1.308,1.034,.838,0,0,1.6,.2,.19,11,1,187,180,23.07,3.647,2,10,1240,2,1->CAE
@@ -758,7 +758,7 @@ If C=3:Then
 			{7,7.5,7,130,5,3.36,2.06,1.38,1.06,.82,0,0,1,.1,.2,21,1,130,152,26.1,3.44,1,8,1233,1->CAE
 		End
 	Else
-		If A=7 and |LCSE(33
+		If A=7 and |LCSE(32
 		Then
 			"PYTHON STR \'15->Str9
 			{17,7,6,206,6,2.26,1.58,1.19,1,.77,.63,0,3.2,.2,.11,11,3,645,600,26.9,3.55,1,16,1522,1,2->CAE
@@ -811,10 +811,10 @@ If C=3:Then
 	Then
 		~.1+fPart(.1int(U->A
 		A+|LCAE(13->|LCAE(13
-		A10->A
+		ABLUE->A
 		A2+|LCAE(4->|LCAE(4
-		A10+|LCAE(18->|LCAE(18
-		A10+|LCAE(19->|LCAE(19
+		ABLUE+|LCAE(18->|LCAE(18
+		ABLUE+|LCAE(19->|LCAE(19
 		A+|LCAE(23->|LCAE(23
 		~.1+fPart(.1int(.1U->A
 		A+|LCAE(13->|LCAE(13
@@ -822,7 +822,7 @@ If C=3:Then
 		|LCAE(23)-2int(.01U->|LCAE(23
 		100fPart(U->|LCAE(16
 		If Ans<=9 or Ans>24
-		12->|LCAE(16
+		BLACK->|LCAE(16
 		TextColor(Ans
 	End
 	Text(99,70,Str9
@@ -832,7 +832,7 @@ If C
 Goto 0
 Lbl 2
 ClrHome
-TextColor(12
+TextColor(BLACK
 If 19=|LCAE(1
 Pause "YOU NEED A CAR TO RACE.
 If 19=|LCAE(1
@@ -848,6 +848,7 @@ DelVar J
 DelVar W
 DelVar theta
 DelVar I
+DelVar K
 ClrDraw
 Menu("EVENT LIST"+Str0,"REGULATION",A,"LADDER",B,"TIME TRIALS",C,Str4,D,"SPECIAL EVENTS",E,"MACHINE TEST",F,"BACK TO HOME",0
 Lbl F
@@ -855,14 +856,14 @@ Lbl F
 Goto 1
 Lbl E
 4->W
-BackgroundOn 23
+BackgroundOn GRAY
 DelVar C
-Horizontal 3.2,16
-|LCSE(4->N
+Horizontal 3.2,BROWN
+min(7,|LCSE(4->N
 For(X,0,N
-	TextColor(12
+	TextColor(BLACK
 	If |LCSE(21+X
-	TextColor(20
+	TextColor(WHITE
 	If not(X
 	Text(30,17,"small1. CLASSIC CAR CUP
 	If X=1
@@ -880,24 +881,24 @@ For(X,0,N
 	If X=7
 	Text(170,17,"small8. RAIN CHECK
 End
-TextColor(20
+TextColor(WHITE
 Text(~1,2,165,"SPECIAL EVENTS
 X-1->X
 Text(50+20(X-(X=8)),17,"BACK
 Repeat K=21 or K=105
 	If K
 	Text(~1,20C+30,5," 
-	C-(C and K=25)+(K=34 and C<=N->C
-	BackgroundOff
-	If C>N
+	C-(C and K=25)+(K=34->C
+	If C>N+1
 	0->C
 	Text(~1,20C+31,5,"[|>]
 	getKey->K
 End
+BackgroundOff
 |LCAE(22->B
 |LCAE(17->A
-11->Q
-If C>=N
+RED->Q
+If C>N
 Goto 2
 If not(C
 Then
@@ -1028,7 +1029,7 @@ Else
 	If not(W
 	Text(110,120,"REQUIRE\D
 	|LCAE(1
-	If 111!=int(|LCSE(5+Ans+10(14<Ans
+	If 111!=int(|LCSE(5+Ans+BLUE(GREEN<Ans
 	Then
 		DelVar W
 		Text(150,90,"CAR MUST BE STOCK
@@ -1041,15 +1042,15 @@ Goto 2
 Goto 1
 Lbl C
 2->W
-If 14=|LCAE(1
+If GREEN=|LCAE(1
 Pause "NO CUSTOM CARS ALLOWED!
-If 14=|LCAE(1
+If GREEN=|LCAE(1
 Goto 2
 Text(~1,2,190,"TIME TRIALS
-Horizontal 3.2,11
-Horizontal 2.3,11
+Horizontal 3.2,RED
+Horizontal 2.3,RED
 Text(28,135,"TIER
-|LCAE(17
+|LCAE(NAVY
 DelVar A
 Text(28,170,Ans
 Text(80,150,|LTTR(3+Ans
@@ -1057,9 +1058,9 @@ Text(110,150,|LTTR(Ans
 Text(80,30,"LONG TRACK
 Text(110,30,"SHORT TRACK
 Text(140,30,"BACK
-Repeat K=21 or K=105
+Repeat K=LTGRAY or K=105
 	If K
-	Text(~1,30A+81,14," 
+	Text(~1,30A+81,GREEN," 
 	A-(A and K=25)+(K=34 and A<2->A
 	Text(30A+80,14,">
 	getKey->K
@@ -1070,13 +1071,13 @@ Goto 2
 |LCAE(17)+3(L=2->theta
 240L/|LTTR(theta->D
 "GHOST->Str2
-21->Q
+LTGRAY->Q
 Goto 1
 Lbl B
 3->W
 Text(~1,2,190,"LADDER RACE
-TextColor(18
-Horizontal 3.2,18
+TextColor(LTBLUE
+Horizontal 3.2,LTBLUE
 Text(~1,95,120,|LCSE(2)-14
 Text(~1,95,145,"/30
 .1|LCSE(2->D
@@ -1108,7 +1109,6 @@ If I>3 or 0>I
 DelVar I
 Text(70,99,"CR. PRIZE:
 Text(70,179,W500D/L
-If 
 Pause "PRES\S ENTER
 Lbl 1
 Full
@@ -1124,7 +1124,7 @@ DelVar O
 Text(0,99,"VS.
 Text(0,124,Str2
 1->G
-23
+GRAY
 If I>=1
 DARKGRAY
 If I>=2
@@ -1134,11 +1134,11 @@ LTBLUE
 For(Y,1.5,~.65,~.05
 	Horizontal Y,Ans
 End
-19+(W>=4 or W=2
+YELLOW+(W>=4 or W=2
 TextColor(Ans
 Horizontal .3,Ans
 Horizontal .5,Ans
-12
+BLACK
 TextColor(Ans
 For(Y,67,112,15
 	For(X,274,281,7
@@ -1154,7 +1154,7 @@ End
 If W>=4 or W=2
 Then
 	Line(15,.4,35,.4,Ans
-	23
+	GRAY
 End
 Horizontal ~.71,Ans
 Horizontal 1.54,Ans
@@ -1191,10 +1191,10 @@ Text(~1,130,0,Str0
 |LCAE(2->A
 |LCAE(3->B
 |LCAE(5->C
-|LCAE(14->E
-|LCAE(15->H
-|LCAE(21->M
-|LCAE(23->V
+|LCAE(GREEN->E
+|LCAE(ORANGE->H
+|LCAE(LTGRAY->M
+|LCAE(GRAY->V
 B-I->B
 Text(150,10,"RPM (X1000)
 Text(5,140,"Time
@@ -1203,48 +1203,48 @@ For(Z,3,0,~.05
 	Text(~1,175,25,R
 	If R=round(R,0
 	Text(~1,175,36,".0
-	Text(~1,20,140,~int(~Z
+	Text(~1,WHITE,140,~int(~Z
 	If (W>=4 or W=2) and not(fPart(Z
 	Pt-On(18+4Z,.4,19
 	getKey->K
 	If R<B
 	Then
-		TextColor(11
+		TextColor(RED
 		Text(190,120,"REV MORE
 	Else
 		If R=B
 		Then
-			TextColor(14
+			TextColor(GREEN
 			Text(190,120,"PERFECT!
 		Else
-			TextColor(11
+			TextColor(RED
 			Text(190,120,"REV LES\S
 		End
 	End
 	If K and R<A
 	Then
-		R+(K=21->R
+		R+(K=LTGRAY->R
 		R+E2not(K=21->R
 	Else
 		If R>A
 		A->R
 		abs(R-E->R
 	End
-	TextColor(12
+	TextColor(BLACK
 End
 If W>=4 or W=2
-Pt-On(18,.4,14
+Pt-On(LTBLUE,.4,GREEN
 0->Z
 Text(~1,175,25,R
-|LCAE(13->A
+|LCAE(MAGENTA->A
 If B=round(R,0
 Then
-	TextColor(18
+	TextColor(LTBLUE
 	Text(190,115,"GOOD START
 	5+|LCSE(1->|LCSE(1
 	B.1->S
 Else
-	TextColor(11
+	TextColor(RED
 	If R>B
 	Then
 		V+int(R.5->V
@@ -1257,13 +1257,13 @@ Else
 End
 If R=B
 Then
-	TextColor(14
+	TextColor(GREEN
 	Text(190,110,"PERFECT START
 	8+|LCSE(1->|LCSE(1
 	R.12->S
 End
 |LCAE(6->F
-TextColor(12
+TextColor(BLACK
 Text(150,160,"GEAR
 Text(150,115,"MPH
 Text(~1,175,170,G
@@ -1288,12 +1288,12 @@ Repeat P>=240L
 	If R>|LCAE(2
 	Then
 		S-(.15A(1.1-GH->S
-		TextColor(11
+		TextColor(RED
 	End
 	Text(~1,175,25,R
 	If S10>|LCAE(4
 	.1|LCAE(4->S
-	TextColor(19
+	TextColor(YELLOW
 	S+(1.1-GH)(.1(A(1-.5(V>0->S
 	If W>3
 	D+.1J->D
@@ -1323,7 +1323,7 @@ Repeat P>=240L
 	Text(102,Ans,"#
 	Pt-On(Ans+2,~.14,Q
 	Pt-On(Ans+7,~.14,Q
-	TextColor(12
+	TextColor(BLACK
 	Z+1->Z
 	Text(~1,20,140,Z
 End
@@ -1340,9 +1340,9 @@ Then
 	If W=4
 	0->|LCSE(21+10theta
 Else
-	TextColor(14
+	TextColor(GREEN
 	Text(~1,40,119,"YOU WIN
-	TextColor(12
+	TextColor(BLACK
 	If 19>|LCSE(3
 	(W=5)+|LCSE(3->|LCSE(3
 	If W=3
@@ -1360,15 +1360,15 @@ Else
 	Ans/L
 	int(Ans+|LCSE(1->|LCSE(1
 End
-TextColor(12
+TextColor(BLACK
 Text(190,115,"PRES\S ENTER            
-TextColor(14
+TextColor(GREEN
 Text(15,12,"+
 Text(15,20,abs(E-|LCSE(1
 Pause 
 ClrDraw
 ClrHome
-10S
+BLUES
 If not(W) and Ans>|LCSE(5
 Then
 	Disp "NEW SPEED RECORD!",Str9,"MPH:
@@ -1390,7 +1390,7 @@ Then
 		Disp Str9,"TIME:
 		Pause Z
 	Else
-		10theta->A
+		BLUEtheta->A
 		1+|LCSE(20+A->|LCSE(20+A
 		Ans->B
 		If fPart(A/2
@@ -1496,11 +1496,12 @@ Then
 					End
 				End
 				Output(8,9,"VS.
-				Output(8,13,Str2
+				Output(8,MAGENTA,Str2
 			End
-			Pause 
 		End
+		Pause 
 	End
-	If theta
-	Goto 1
-	Goto 0
+End
+If theta
+Goto 1
+Goto 0
