@@ -4,7 +4,7 @@ CALCULATOR STREET RACING II: EVOLUTION X V1.0 -  Expand your horizons.
 
 A drag racing game written by Oxiti8 in pure TI-BASIC for the TI-84 Evo.
 
-!\[Title screen](Release screenshots/Titlescreen.png)
+!\[Title screen](https://github.com/NinjaWeedle/CSRacing-Evolution/blob/60395e07ed5611691e9e506c39ed13b7d59b5025/Release%20screenshots/Titlescreen.png)
 
 
 
@@ -83,24 +83,7 @@ When you first start CSRacing II: Evolution X, you wont be given a car, but rath
 To buy your first car, navigate to the "BUY CARS" option in the home menu and press 2nd or Enter to select it.
 
 
-
-CR:20000\_\_\_\_\_\_\_\_\_\_\_\_HOME\_
-
->GO RACE    |NONE\_\_\_\_\_\_\_\_
-
-&#x20;TUNING     |\_\_CAR INFO\_\_
-
-&#x20;PAINTSHOP  |    TIER 0
-
-&#x20;CHANGE CAR |HP:   0
-
-&#x20;RECORDS    |LB-FT:0
-
-&#x20;BUY CARS   |WT:   0
-
-&#x20;QUIT       |REGION:
-
-
+!\[Menu screen](https://github.com/NinjaWeedle/CSRacing-Evolution/blob/60395e07ed5611691e9e506c39ed13b7d59b5025/Release%20screenshots/Main%20menu.png)
 
 Upon entering the "BUY CARS" menu, you will see 4 options: "NORTH AMERICA", "EUROPE", "ASIA", and "BACK". (BACK sends you to the home menu)
 
@@ -134,7 +117,7 @@ Racing controls:
 
 
 
-!\[Race screen](Release screenshots/machine test.png)
+!\[Race screen](https://github.com/NinjaWeedle/CSRacing-Evolution/blob/60395e07ed5611691e9e506c39ed13b7d59b5025/Release%20screenshots/machine%20test.png)
 
 
 
@@ -157,11 +140,6 @@ Once the race begins, your car will begin accelerating automatically, so you sho
 
 
 3\. HOME MENU
-
-
-!\[Menu screen](Release screenshots/Main menu.png)
-
-
 
 
 Upon starting the game, you will be greeted by the home menu.
