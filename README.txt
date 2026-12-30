@@ -1,4 +1,4 @@
-CALCULATOR STREET RACING II: EVOLUTION X (Beta) -  Expand your horizons.
+CALCULATOR STREET RACING II: EVOLUTION X V1.0 -  Expand your horizons.
 
 A drag racing game written by Oxiti8 in pure TI-BASIC for the TI-84 Evo and TI-84 Plus CE.
 
@@ -113,7 +113,7 @@ Each mode has its own rules:
  
 - Regulation: Any car with any upgrades can enter. After selecting this option, you'll be asked to enter a difficulty level, and after that, the track length.
   -- The difficulty level is the MPH the opponent will travel at: Entering a difficulty of 10 will have the opponent drive at a constant 10 MPH, a difficulty of 35 equates to 35 MPH, and so on and so forth. The higher the difficulty level, the better the rewards!
-  -- After entering the difficulty, you'll be asked to specify the length of the road. A length of 1 is the standard length, 2 is double length, 3 is triple length, 4 is quadruple length, and 5 is quintuple length. The track length does not affect the Cr. earned for winning, but does slightly increase the payment for losing.
+  -- After entering the difficulty, you'll be asked to specify the length of the road. A length of 1 is the standard length, 2 is double length, 3 is triple length, 4 is quadruple length, and 5 is quintuple length. The track length does not affect the Cr. earned for winning, but does slightly increase the payment for losing.  After finishing Special Event 8, you will also be able to configure the weather.
 
 - Ladder: Race your way through 30 increasingly challenging races! The Grand Prize is 10000 Cr. Beware though: If you lose a race, you'll be knocked down a spot on the ladder.
 
@@ -123,14 +123,15 @@ Each mode has its own rules:
 - Car Specific: Race in unique races specific to each car in the game. Each one will test your mastery of a specific car. 
   -- There's a catch: you can't use any upgrades. The difficulty is high, but so is the prize money!
 
-- *Custom Spec: This one does not appear on the event list initially. To access it, you must beat all 13 of the Car Specific races. Once you've beaten them all, the "Car Specific" option on the event list will be replaced with "Custom Spec".
-  -- Custom Spec allows you to mess with the race settings to your heart's content, even if it might cause an error. You can set the racetrack length as high or low as you want, mess with the more advanced opponent AI type (including making them go backwards if you really want although this will cause an error), and earn big prize money.
+- *Custom Spec: This one does not appear on the event list initially. To access it, you must beat all 17 of the Car Specific races. Once you've beaten them all, the "Car Specific" option on the event list will be replaced with "Custom Spec".
+  -- Custom Spec allows you to mess with the race settings to your heart's content, even if it might cause an error. You can set the racetrack length as high or low as you want, mess with the more advanced opponent AI type (including making them go backwards if you really want although this will cause an error), and earn big prize money.  You can also set the weather to any value you like, even Drought (-0.5).
 
 - Special Events: Race in 8 unique events with various restrictions and differences depending on the event. Beat each event in order to unlock the next one.
   -- Every even-numbered Special Event is a championship, meaning it consists of three back-to-back races as opposed to one.
   -- Beating the fifth Special Event unlocks the Oxiti Increceba- an incredibly fast car!
   -- Beating the sixth Special Event gets you a Custom Car license, allowing you to use Custom Cars you've created in CSRacing II  (Though that isn't relevant for Evo X yet.)
   -- Beating the seventh Special Event unlocks the 2024 Oxiti Increceba GT, formerly a DLC car.
+  -- Beating the eighth Special Event unlocks configurable weather conditions in regulation races, which affects traction and the optimal launch RPM. (0 = Default, 1 = Rain, 2 = Snow, 3 = Ice)
 
 - Machine Test: Test out your car's top speed here. There's no CR. prize here.
   -- Your top speed is recorded in this mode- try to shoot for a high score!
@@ -193,8 +194,8 @@ Event 3: JP Tuner Trials - Allows only JP cars
 Event 4: Tier 2 Championship - Allows all Tier 2 cars
 Event 5: Top speed Showdown - All cars allowed
 Event 6: Tier 3 Championship - Allows all Tier 3 cars
-Event 7: Increceba vs. Increceba - Allows only increcebas
-Event 8: Rain Check - Traction is halved, allows all cars
+Event 7: Increceba vs. Increceba - Allows only Increcebas
+Event 8: Rain Check - Traction is reduced in various weather conditions.  All cars allowed.
 
 
 < III. EXTRA INFORMATION >

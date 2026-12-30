@@ -969,12 +969,13 @@ Then
 		9->C
 	End
 End
-If C=7
+If C=6
 Then
 	|LCAE(1
 	If Ans=13 or Ans=115
 	Then
-		5->L
+		0.75->L
+		.5->D
 		2.6->J
 		"OXITI->Str2
 	Else
@@ -982,10 +983,15 @@ Then
 		9->C
 	End
 End
-If C=8
+If C=7
 Then
 	1->I
-
+	2->L
+	2->J
+	"THRASH->Str2
+	Output(4,12,"RACE 1
+	Output(6,9,"PHASE 1: RAIN
+	Pause 
 End
 If C=9
 Goto 2
@@ -1096,8 +1102,13 @@ Input "LENGTH?",L
 abs(L->L
 If L>5 or not(L
 1->L
+If |LCSE(28
+Input "WEATHER?",I
+If I>3 or 0>I
+DelVar I
 Text(70,99,"CR. PRIZE:
 Text(70,179,W500D/L
+If 
 Pause "PRES\S ENTER
 Lbl 1
 Full
@@ -1113,11 +1124,18 @@ DelVar O
 Text(0,99,"VS.
 Text(0,124,Str2
 1->G
+23
+If I>=1
+DARKGRAY
+If I>=2
+WHITE
+If I>=3
+LTBLUE
+For(Y,1.5,~.65,~.05
+	Horizontal Y,Ans
+End
 19+(W>=4 or W=2
 TextColor(Ans
-For(Y,1.5,~.65,~.05
-	Horizontal Y,23
-End
 Horizontal .3,Ans
 Horizontal .5,Ans
 12
@@ -1177,6 +1195,7 @@ Text(~1,130,0,Str0
 |LCAE(15->H
 |LCAE(21->M
 |LCAE(23->V
+B-I->B
 Text(150,10,"RPM (X1000)
 Text(5,140,"Time
 For(Z,3,0,~.05
@@ -1387,7 +1406,7 @@ Then
 				111.11->|LCSE(18
 				Disp "OXITI INCRECEBA UNLOCKED
 			End
-			If A=8 and not(|LCSE(30
+			If A=7 and not(|LCSE(30
 			Then
 				111.12->|LCSE(30
 				Disp "OXITI INCRECEBA GT UNLOCKED
@@ -1406,9 +1425,11 @@ Then
 					111.12->|LCSE(19
 					Disp "CUSTOM CAR LICENSE","OBTAINED
 				End
+				If A=8
+				Disp "WEATHER OPTIONS UNLOCKED
 			Else
-				Output(4,11,"RACE
-				Output(4,16,B+1
+				Output(4,12,"RACE
+				Output(4,17,B+1
 				If B=1
 				Then
 					If A=2
@@ -1431,6 +1452,15 @@ Then
 						2.8->J
 						DARKGRAY->Q
 						"GIO->Str2
+					End
+					If A=8
+					Then
+						1.5->L
+						.9->D
+						2->I
+						1.9->J
+						"RINCH->Str2
+						Output(6,9,"PHASE 2: SNOW
 					End
 				Else
 					If A=2
@@ -1457,13 +1487,16 @@ Then
 					If A=8
 					Then
 						"OXITI->Str2
-						
-						
-						RED->Q
+						3->I
+						DelVar D
+						4->L
+						1.4->J
+						ORANGE->Q
+						Output(6,9,"PHASE 3: ICE
 					End
-					Output(7,8,"VS.
-					Output(7,12,Str2
 				End
+				Output(8,9,"VS.
+				Output(8,13,Str2
 			End
 			Pause 
 		End

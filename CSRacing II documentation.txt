@@ -151,8 +151,8 @@ Event 3: JP Tuner Trials - Allows only JP cars
 Event 4: Tier 2 Championship - Allows all Tier 2 cars
 Event 5: Top speed Showdown - All cars allowed
 Event 6: Tier 3 Championship - Allows all Tier 3 cars
-Event 7:
-Event 8:
+Event 7: Increceba vs. Increceba - Allows only Increcebas
+Event 8: Rain Check - Traction is reduced in various weather conditions.  All cars allowed.
 
 Variables when in menu:
 C = Event Selected
